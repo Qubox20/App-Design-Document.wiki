@@ -22,13 +22,14 @@ Welcome to the App-Design-Document wiki!
 
 #### Objective
 [explain the goal of the app]
+The goal of my app is to have people not get off the toilet for toilet paper when they are pooping.
 
 #### Audience
-[who is this app targeting?]
+Everyone except Kim Joh Un because he works so hard that he doesn't poop or pee.
 
 #### Experience
 [how will your users interact with this app?]
-
+They will clip a button and it will send a message to everyone in their house.
 [Back to top ^](#)
 
 ---
@@ -37,21 +38,26 @@ Welcome to the App-Design-Document wiki!
 
 #### Screens
 * [list the different screens used in the app]
+there's most likely only going to be one screen
 
 #### External services
 * [list which APIs or external services will your app use?]
+Mabe a card sliding API or a messaging one
 
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
+Probably one
 * View Controllers
   * [list all view controllers you will need]
+Probably one
 * Other Classes
   * [list any other classes you will need]
+not many
 
 #### Data models
 * [list all Firebase data models your app will need]
-
+as much as I need
 [Back to top ^](#)
 
 ---
