@@ -25,11 +25,11 @@ Welcome to the App-Design-Document wiki!
 The goal of my app is to have people not get off the toilet for toilet paper when they are pooping.
 
 #### Audience
-Everyone except Kim Joh Un because he works so hard that he doesn't poop or pee.
+Everyone that forgets(everyone with low attention spans or bad memory).
 
 #### Experience
 [how will your users interact with this app?]
-They will clip a button and it will send a message to everyone in their house.
+They will fill out a couple of things saying who borrowed ur stuff.
 [Back to top ^](#)
 
 ---
@@ -38,11 +38,11 @@ They will clip a button and it will send a message to everyone in their house.
 
 #### Screens
 * [list the different screens used in the app]
-there's most likely only going to be one screen
+There's most likely only going to be one or two screens.
 
 #### External services
 * [list which APIs or external services will your app use?]
-Mabe a card sliding API or a messaging one
+Mabe a card sliding API or a messaging one and a push notification one
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -68,14 +68,15 @@ as much as I need
 #### Week 1
 _planning your app_
 * [goals for the week]
+Start the app
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-
+Finish the visual elements
 #### Week 3
 * [goals for the week]
-
+Finish the app
 #### Week 4
 * [goals for the week, should be finishing all core features]
 
