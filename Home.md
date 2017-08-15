@@ -22,7 +22,7 @@ Welcome to the App-Design-Document wiki!
 
 #### Objective
 [explain the goal of the app]
-The goal of my app is to have people not get off the toilet for toilet paper when they are pooping.
+The goal of my app is to have people not get their stuff back.
 
 #### Audience
 Everyone that forgets(everyone with low attention spans or bad memory).
